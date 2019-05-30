@@ -4,7 +4,7 @@ Usually specifying, `.cubic` or `.linear` would suffice. However, when it is req
 
 Assume a variable changes between `0.0` and `1.0` according to the following timings.
 ```
-timings = [0.0, 0.4, 0.6, 0.0]
+timings = [0.0, 0.4, 0.6, 1.0]
 ```
 
 Accordingly, the value of the variables will be stored as follows.
